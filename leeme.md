@@ -29,3 +29,4 @@ El diagrama de dispersión generado (`Segmentación de Canciones en Spotify por 
 
 ## Estructura del Proyecto
 ![alt text](image-4.png)
+![alt text](image-5.png)
