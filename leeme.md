@@ -28,12 +28,4 @@ El diagrama de dispersión generado (`Segmentación de Canciones en Spotify por 
 ---
 
 ## Estructura del Proyecto
-
-```text
-U3-ACT8-APRENDIZAJE.../
-├── .venv-0148/                  # Entorno virtual aislado de Python
-├── datos/
-│   └── canciones_spotify.csv    # Dataset generado automáticamente por el script
-├── leeme-0148.md                # Documentación paso a paso de la práctica
-├── recomendador-0148.py         # Código fuente del modelo K-Means y visualización
-└── requirements.txt             # Dependencias del proyecto
+![alt text](image-4.png)
